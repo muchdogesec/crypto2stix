@@ -730,10 +730,6 @@ The bundle file is also names in the format `bundle--<UUIDV5>.json`.
 * The STIX 2.1 specification: [STIX 2.1 docs](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
 * [Blockchain API](https://www.blockchain.com/explorer/api/blockchain_api)
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
